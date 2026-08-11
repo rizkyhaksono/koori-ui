@@ -8,10 +8,10 @@
     "start": "next start"
   },
   "dependencies": {
-    "fumadocs-ui": "^14",
-    "fumadocs-core": "^14",
+    "fumadocs-ui": "^16",
+    "fumadocs-core": "^16",
     "fumadocs-mdx": "^15",
-    "next": "^15",
+    "next": "^16",
     "react": "^19",
     "react-dom": "^19",
     "koori-ui": "^1.0.7",
