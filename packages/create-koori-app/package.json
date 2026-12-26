@@ -28,8 +28,8 @@
     "prompts": "^2.4.2"
   },
   "devDependencies": {
-    "@types/node": "^22",
+    "@types/node": "^22.20.8",
     "@types/prompts": "^2.4.9",
-    "typescript": "^5.7.0"
+    "typescript": "^6.0.3"
   }
 }

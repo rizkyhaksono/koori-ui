@@ -23,7 +23,7 @@ import {
     GlassEmpty,
     GlassTimeline, GlassTimelineItem,
     GlassLineChart,
-    GlassButton, GlassInput, GlassPanel, GlassBadge,
+    GlassButton, GlassInput, GlassPanel,
 } from "koori-ui";
 import { Bold, Italic, Underline, FileText, User, Settings, Mail, MessageSquare, PlusCircle, Inbox } from "lucide-react";
 

@@ -79,7 +79,7 @@ import {
     GlassToastClose,
     GlassToaster,
 } from "koori-ui";
-import { User, Bell, Settings, MoreHorizontal, ChevronDown } from "lucide-react";
+import { User, Bell, Settings, MoreHorizontal } from "lucide-react";
 
 const chartData = [
     { name: "Jan", revenue: 4000, users: 2400 },
@@ -329,12 +329,12 @@ export function ComponentsShowcase() {
                     </GlassTabsList>
                     <GlassTabsContent value="account">
                         <GlassCard className="mt-2 text-sm p-4 text-[var(--koori-muted)]">
-                            Make changes to your account here. Click save when you're done.
+                            Make changes to your account here. Click save when you&apos;re done.
                         </GlassCard>
                     </GlassTabsContent>
                     <GlassTabsContent value="password">
                         <GlassCard className="mt-2 text-sm p-4 text-[var(--koori-muted)]">
-                            Change your password here. After saving, you'll be logged out.
+                            Change your password here. After saving, you&apos;ll be logged out.
                         </GlassCard>
                     </GlassTabsContent>
                 </GlassTabs>

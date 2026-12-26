@@ -16,7 +16,6 @@ export const GlassMenubar = forwardRef<
 GlassMenubar.displayName = "GlassMenubar";
 
 export const GlassMenubarMenu = MenubarPrimitive.Menu;
-GlassMenubarMenu.displayName = "GlassMenubarMenu";
 export type GlassMenubarMenuProps = ComponentPropsWithRef<typeof MenubarPrimitive.Menu>;
 
 export type GlassMenubarTriggerProps = ComponentPropsWithRef<typeof MenubarPrimitive.Trigger>;
